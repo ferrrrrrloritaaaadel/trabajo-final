@@ -1,0 +1,150 @@
+/* --- Estilos Generales y Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f4f4f9; /* Un gris muy claro para el fondo */
+    color: #333;
+    line-height: 1.6;
+}
+
+.contenedor-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- Header --- */
+.site-header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.site-header h1 {
+    font-size: 2.5em;
+    font-weight: 600;
+    color: #d81b60; /* Un rosa fuerte como color principal */
+}
+
+.site-header p {
+    font-size: 1.1em;
+    color: #777;
+}
+
+/* --- Contenido Principal --- */
+.contenedor-principal > h2 {
+    text-align: center;
+    margin: 40px 0 10px 0;
+    font-size: 2em;
+    color: #333;
+}
+
+.contenedor-principal > p {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    color: #666;
+}
+
+/* --- Catálogo de Productos (Grid) --- */
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Grid responsivo */
+    gap: 30px; /* Espacio entre las tarjetas */
+}
+
+/* --- Tarjeta de Producto --- */
+.producto {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden; /* Para que la imagen no se salga de los bordes redondeados */
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto:hover {
+    transform: translateY(-10px); /* Efecto de levantar la tarjeta al pasar el ratón */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.producto img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* Hace que la imagen cubra el espacio sin deformarse */
+    display: block;
+}
+
+.producto h3 {
+    font-size: 1.4em;
+    font-weight: 600;
+    margin: 20px 0 10px 0;
+    color: #333;
+}
+
+.producto p {
+    font-size: 0.95em;
+    color: #666;
+    padding: 0 20px 30px 20px;
+    font-weight: 300;
+}
+
+/* --- Footer --- */
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: #ffffff;
+    border-top: 1px solid #e0e0e0;
+    color: #777;
+    font-size: 0.9em;
+}
+
+.capa {
+    position:absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #1c1c1d;
+    opacity: 0.5;
+    mix-blend-mode: overlay;
+
+
+}
+
+.introduccion {
+    padding-top: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+
+}
+
+button {
+    display: inline-block;
+    border: none;
+    height: 50px;
+    border-radius: 30px;
+    padding: 10px 0;
+    width: 200px;
+    background-color: rgb(240, 240, 240);
+    font-size: 1.8rem;
+    color: #3f3f3f;
+    font-weight: 800;
+    transition: 150ms;
+    margin-top: 40px;
+    justify-content: center;
+}
